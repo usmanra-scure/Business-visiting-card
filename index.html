@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Premium Digital Card - Usman Rajput</title>
+    <style>
+        body {
+            background: #000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .card {
+            width: 350px;
+            padding: 40px;
+            background: #111;
+            border-radius: 20px;
+            border: 2px solid #ff0055;
+            text-align: center;
+            box-shadow: 0 0 20px #ff0055, inset 0 0 10px #ff0055;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Animated Glow Background */
+        .card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: conic-gradient(transparent, transparent, transparent, #ff0055);
+            animation: rotate 4s linear infinite;
+        }
+
+        @keyframes rotate {
+            100% { transform: rotate(360deg); }
+        }
+
+        .inner-card {
+            background: #000;
+            border-radius: 15px;
+            padding: 30px;
+            position: relative;
+            z-index: 1;
+        }
+
+        h1 {
+            color: #fff;
+            font-size: 28px;
+            text-transform: uppercase;
+            text-shadow: 0 0 10px #ff0055, 0 0 20px #ff0055;
+            margin: 0;
+        }
+
+        p {
+            color: #00f2ff;
+            font-size: 14px;
+            letter-spacing: 2px;
+            margin-bottom: 30px;
+            text-shadow: 0 0 5px #00f2ff;
+        }
+
+        .btn {
+            display: block;
+            padding: 10px;
+            margin: 10px 0;
+            color: #fff;
+            text-decoration: none;
+            border: 1px solid #fff;
+            border-radius: 5px;
+            transition: 0.3s;
+            text-transform: uppercase;
+            font-size: 12px;
+            animation: pulse 1.5s infinite;
+        }
+
+        .btn:hover {
+            background: #ff0055;
+            box-shadow: 0 0 20px #ff0055;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(255, 0, 85, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(255, 0, 85, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(255, 0, 85, 0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="inner-card">
+            <h1>Usman Rajput</h1>
+            <p>Creative Developer & Designer</p>
+            
+            <a href="#" class="btn">View Portfolio</a>
+            <a href="#" class="btn" style="animation-delay: 0.5s;">Contact Me</a>
+            <a href="#" class="btn" style="animation-delay: 1s;">Hire Now</a>
+        </div>
+    </div>
+
+</body>
+</html>
